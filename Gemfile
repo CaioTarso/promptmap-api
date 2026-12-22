@@ -9,6 +9,18 @@ gem "puma", ">= 5.0"
 # Build JSON APIs with ease [https://github.com/rails/jbuilder]
 # gem "jbuilder"
 
+# paginação de resultados
+gem "pagy", "~> 9.3"
+
+gem "devise"
+
+gem "devise-jwt"
+
+gem "rack-cors"
+
+# Serializers for JSON API responses
+gem "active_model_serializers", "~> 0.10.0"
+
 # Use Active Model has_secure_password [https://guides.rubyonrails.org/active_model_basics.html#securepassword]
 # gem "bcrypt", "~> 3.1.7"
 
